@@ -1,0 +1,8 @@
+org_id,name,email_domain,type
+WFP,World Food Programme,wfp.example,WFP
+CP01,Brightwater Relief Society,brightwater.example,CP
+CP02,Sundarpur Development Trust,sundarpur.example,CP
+CP03,Bayshore Community Action,bayshore.example,CP
+CP04,Greenleaf Livelihoods Bangladesh,greenleaf.example,CP
+CP05,Mothercare Outreach Foundation,mothercare.example,CP
+CP06,Hillside Resilience Network,hillside.example,CP

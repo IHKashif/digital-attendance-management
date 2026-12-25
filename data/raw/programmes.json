@@ -1,0 +1,28 @@
+{
+ "meta": {
+  "exported_on": "2022-11-30",
+  "source": "Attendance tracker (fictional data)"
+ },
+ "value": [
+  {
+   "programme_id": "NUT",
+   "name": "Nutrition",
+   "duplicates_allowed": true
+  },
+  {
+   "programme_id": "SR",
+   "name": "Self-Reliance",
+   "duplicates_allowed": false
+  },
+  {
+   "programme_id": "SMEP",
+   "name": "SMEP Engineering",
+   "duplicates_allowed": false
+  },
+  {
+   "programme_id": "DRR",
+   "name": "DRR",
+   "duplicates_allowed": false
+  }
+ ]
+}

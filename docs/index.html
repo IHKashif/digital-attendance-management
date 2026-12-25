@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Attendance Tracker</title>
+<meta name="claude:search" content="An interactive attendance tracker for humanitarian cash-for-work and nutrition projects, built on fictional data. Sign in as a WFP admin, a programme lead, a partner organisation or a data entry operator to see attendance, blocked duplicates (repeat, household and cross-project), no-show replacements from reserve lists, a camp grid map, and date-filtered reports. White page, black text, blue headings and a left sidebar, like an analytics or monitoring dashboard.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--blue:#007dbc;--blue-d:#00609a;--ink:#111;--mut:#5a5a5a;--line:#e2e2e2;--soft:#f3f8fc;--bad:#b42318;--ok:#027a48}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%}
+body{background:#fff;color:var(--ink);font:16px/1.5 "Source Sans 3",system-ui,sans-serif}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+h1,h2,h3{color:var(--blue);line-height:1.15;margin:0 0 6px;font-weight:700}
+h1{font-size:30px}h2{font-size:22px}h3{font-size:17px}
+a{color:var(--blue-d)}
+button,input,select{font:inherit;font-size:16px;color:inherit}
+button{min-height:40px;padding:0 14px;border:1px solid var(--ink);background:#fff;cursor:pointer;border-radius:2px;font-weight:600}
+button.pri{background:var(--blue);border-color:var(--blue);color:#fff}
+button.link{border:0;background:none;padding:0;min-height:auto;color:var(--blue-d);text-decoration:underline;font-weight:600}
+input,select{min-height:40px;padding:4px 8px;border:1px solid #bdbdbd;background:#fff;border-radius:2px}
+:focus-visible{outline:3px solid #7cc0e8;outline-offset:1px}
+.mut{color:var(--mut)}.small{font-size:14px}
+.layout{display:grid;grid-template-columns:240px minmax(0,1fr);min-height:100%}
+aside{border-right:1px solid var(--line);padding:22px 18px;position:sticky;top:0;height:100vh;overflow:auto;display:flex;flex-direction:column;gap:18px}
+aside .brand{font-weight:700;font-size:19px;color:var(--blue)}
+aside nav{display:grid;gap:2px}
+aside nav button{border:0;border-left:3px solid transparent;text-align:left;padding:8px 10px;min-height:40px;font-weight:600;background:none;border-radius:0}
+aside nav button.on{border-left-color:var(--blue);color:var(--blue);background:var(--soft)}
+aside .who{font-size:14px;border-top:1px solid var(--line);padding-top:12px}
+aside .foot{margin-top:auto;font-size:13px;color:var(--mut);display:grid;gap:8px}
+main{padding:22px clamp(16px,3vw,36px) 60px}
+.filters{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:end;padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.filters label{display:grid;gap:2px;font-size:13px;color:var(--mut);font-weight:600}
+.filters select,.filters input{min-width:130px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border-top:2px solid var(--ink);margin-bottom:26px}
+.kpis div{padding:12px 14px 6px 0}
+.kpis b{display:block;font-size:32px;line-height:1.05;font-weight:700}
+.kpis span{font-size:14px;color:var(--mut)}
+.cols{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:1100px){.cols{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+section.block{margin-bottom:30px}
+.chart{position:relative;height:280px}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:700;border-bottom:2px solid var(--ink);white-space:nowrap}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.tag{font-size:12px;font-weight:700;padding:1px 6px;border:1px solid currentColor;border-radius:2px;white-space:nowrap}
+.bad{color:var(--bad)}.ok{color:var(--ok)}.blue{color:var(--blue-d)}
+.note{border-left:3px solid var(--blue);padding:8px 12px;background:var(--soft);margin:0 0 18px;font-size:15px}
+.note.err{border-left-color:var(--bad)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--mut);align-items:center}
+.legend i{display:inline-block;width:14px;height:10px;margin-right:4px;vertical-align:middle}
+.map svg{width:100%;height:auto;max-width:760px;display:block}
+.map rect.camp{stroke:#fff;stroke-width:2;cursor:pointer}
+.map rect.camp.sel{stroke:var(--ink);stroke-width:3}
+.form{display:grid;gap:14px;max-width:640px}
+.form label{display:grid;gap:4px;font-weight:600;font-size:14px}
+.radio{display:flex;gap:18px;flex-wrap:wrap}.radio label{display:flex;gap:6px;align-items:center;font-weight:400;font-size:16px}
+.card{border:1px solid var(--line);padding:14px 16px}
+.login{max-width:1040px;margin:0 auto;padding:40px clamp(16px,4vw,40px) 60px;display:grid;gap:30px}
+@media(min-width:900px){.login{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}}
+.acct{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;border:0;border-bottom:1px solid var(--line);text-align:left;padding:10px 4px;min-height:auto;font-weight:400;border-radius:0;width:100%;background:none}
+.acct:hover{background:var(--soft)}
+.acct b{font-weight:700}.acct span{font-size:14px;color:var(--mut)}
+@media(max-width:900px){.layout{grid-template-columns:minmax(0,1fr)}aside{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line)}aside nav{grid-auto-flow:column;overflow-x:auto}aside nav button{white-space:nowrap;border-left:0;border-bottom:3px solid transparent}aside nav button.on{border-bottom-color:var(--blue)}aside .foot{margin-top:0}}
+</style>
+</head>
+<body>
+<div id="app"><p style="padding:40px">Loading attendance data…</p></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

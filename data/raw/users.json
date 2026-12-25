@@ -1,0 +1,182 @@
+{
+ "meta": {
+  "exported_on": "2022-11-30",
+  "source": "Attendance tracker (fictional data)"
+ },
+ "value": [
+  {
+   "email": "admin@wfp.example",
+   "name": "Farhana Islam",
+   "role": "wfp_admin",
+   "scope": null
+  },
+  {
+   "email": "nutrition@wfp.example",
+   "name": "Rashed Karim",
+   "role": "wfp_programme",
+   "scope": "NUT"
+  },
+  {
+   "email": "selfreliance@wfp.example",
+   "name": "Nadia Rahman",
+   "role": "wfp_programme",
+   "scope": "SR"
+  },
+  {
+   "email": "smep@wfp.example",
+   "name": "Arifur Rahman",
+   "role": "wfp_programme",
+   "scope": "SMEP"
+  },
+  {
+   "email": "drr@wfp.example",
+   "name": "Selina Akter",
+   "role": "wfp_programme",
+   "scope": "DRR"
+  },
+  {
+   "email": "focal@brightwater.example",
+   "name": "Jahid Hasan",
+   "role": "cp",
+   "scope": "CP01"
+  },
+  {
+   "email": "focal@sundarpur.example",
+   "name": "Moumita Das",
+   "role": "cp",
+   "scope": "CP02"
+  },
+  {
+   "email": "focal@bayshore.example",
+   "name": "Kamal Uddin",
+   "role": "cp",
+   "scope": "CP03"
+  },
+  {
+   "email": "focal@greenleaf.example",
+   "name": "Sharmin Sultana",
+   "role": "cp",
+   "scope": "CP04"
+  },
+  {
+   "email": "focal@mothercare.example",
+   "name": "Rokeya Begum",
+   "role": "cp",
+   "scope": "CP05"
+  },
+  {
+   "email": "focal@hillside.example",
+   "name": "Abul Kalam",
+   "role": "cp",
+   "scope": "CP06"
+  },
+  {
+   "email": "deo1@greenleaf.example",
+   "name": "Data entry operator 1",
+   "role": "data_entry",
+   "scope": "CP04"
+  },
+  {
+   "email": "deo2@greenleaf.example",
+   "name": "Data entry operator 2",
+   "role": "data_entry",
+   "scope": "CP04"
+  },
+  {
+   "email": "deo3@greenleaf.example",
+   "name": "Data entry operator 3",
+   "role": "data_entry",
+   "scope": "CP04"
+  },
+  {
+   "email": "deo1@hillside.example",
+   "name": "Data entry operator 1",
+   "role": "data_entry",
+   "scope": "CP06"
+  },
+  {
+   "email": "deo2@hillside.example",
+   "name": "Data entry operator 2",
+   "role": "data_entry",
+   "scope": "CP06"
+  },
+  {
+   "email": "deo3@hillside.example",
+   "name": "Data entry operator 3",
+   "role": "data_entry",
+   "scope": "CP06"
+  },
+  {
+   "email": "deo1@sundarpur.example",
+   "name": "Data entry operator 1",
+   "role": "data_entry",
+   "scope": "CP02"
+  },
+  {
+   "email": "deo2@sundarpur.example",
+   "name": "Data entry operator 2",
+   "role": "data_entry",
+   "scope": "CP02"
+  },
+  {
+   "email": "deo3@sundarpur.example",
+   "name": "Data entry operator 3",
+   "role": "data_entry",
+   "scope": "CP02"
+  },
+  {
+   "email": "deo1@bayshore.example",
+   "name": "Data entry operator 1",
+   "role": "data_entry",
+   "scope": "CP03"
+  },
+  {
+   "email": "deo2@bayshore.example",
+   "name": "Data entry operator 2",
+   "role": "data_entry",
+   "scope": "CP03"
+  },
+  {
+   "email": "deo3@bayshore.example",
+   "name": "Data entry operator 3",
+   "role": "data_entry",
+   "scope": "CP03"
+  },
+  {
+   "email": "deo1@mothercare.example",
+   "name": "Data entry operator 1",
+   "role": "data_entry",
+   "scope": "CP05"
+  },
+  {
+   "email": "deo2@mothercare.example",
+   "name": "Data entry operator 2",
+   "role": "data_entry",
+   "scope": "CP05"
+  },
+  {
+   "email": "deo3@mothercare.example",
+   "name": "Data entry operator 3",
+   "role": "data_entry",
+   "scope": "CP05"
+  },
+  {
+   "email": "deo1@brightwater.example",
+   "name": "Data entry operator 1",
+   "role": "data_entry",
+   "scope": "CP01"
+  },
+  {
+   "email": "deo2@brightwater.example",
+   "name": "Data entry operator 2",
+   "role": "data_entry",
+   "scope": "CP01"
+  },
+  {
+   "email": "deo3@brightwater.example",
+   "name": "Data entry operator 3",
+   "role": "data_entry",
+   "scope": "CP01"
+  }
+ ]
+}

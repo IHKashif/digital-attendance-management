@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+# large files rebuilt by `python -m attendance.pipeline --generate` (samples are in data/sample/)
+data/raw/odk_submissions.json
+data/processed/submissions.csv
+data/outputs/submissions_checked.csv

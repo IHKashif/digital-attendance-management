@@ -1,0 +1,50 @@
+{
+ "meta": {
+  "exported_on": "2022-11-30",
+  "source": "Attendance tracker (fictional data)"
+ },
+ "value": [
+  {
+   "org_id": "WFP",
+   "name": "World Food Programme",
+   "email_domain": "wfp.example",
+   "type": "WFP"
+  },
+  {
+   "org_id": "CP01",
+   "name": "Brightwater Relief Society",
+   "email_domain": "brightwater.example",
+   "type": "CP"
+  },
+  {
+   "org_id": "CP02",
+   "name": "Sundarpur Development Trust",
+   "email_domain": "sundarpur.example",
+   "type": "CP"
+  },
+  {
+   "org_id": "CP03",
+   "name": "Bayshore Community Action",
+   "email_domain": "bayshore.example",
+   "type": "CP"
+  },
+  {
+   "org_id": "CP04",
+   "name": "Greenleaf Livelihoods Bangladesh",
+   "email_domain": "greenleaf.example",
+   "type": "CP"
+  },
+  {
+   "org_id": "CP05",
+   "name": "Mothercare Outreach Foundation",
+   "email_domain": "mothercare.example",
+   "type": "CP"
+  },
+  {
+   "org_id": "CP06",
+   "name": "Hillside Resilience Network",
+   "email_domain": "hillside.example",
+   "type": "CP"
+  }
+ ]
+}

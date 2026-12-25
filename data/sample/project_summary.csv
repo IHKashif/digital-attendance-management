@@ -1,0 +1,13 @@
+project_id,project,programme,camp,individuals_reached,households_reached,female,male,attendance_rate,repeat_blocked,household_blocked,cross_project_blocked,not_enrolled,unknown_id,no_show_replacements,paid_usd
+PRJ-01,SMEP Engineering - Camp 12 Slope Stabilization,SMEP,12,86,86,14,72,93.1,82,13,0,82,85,7,23228.0
+PRJ-02,SMEP Engineering - Camp 18 Drainage Clearing,SMEP,18,88,88,18,70,92.1,54,4,0,65,45,8,15332.0
+PRJ-03,SMEP Engineering - Camp 22 Pathway Repair,SMEP,22,69,69,26,43,88.5,53,3,0,45,27,11,11212.0
+PRJ-04,Self-Reliance - Camp 4 Sanitary Napkin Production,SR,4,51,51,46,5,91.3,54,8,0,56,51,1,12467.0
+PRJ-05,Self-Reliance - Camp 8 Tailoring,SR,8,58,58,53,5,89.5,39,5,0,48,36,11,8095.5
+PRJ-06,Self-Reliance - Camp 26 Homestead Gardening,SR,26,55,55,54,1,87.8,27,3,4,31,34,6,8148.0
+PRJ-07,Nutrition - Camp 8 Mother & Child Benefit Program,NUT,8,64,64,64,0,93.2,69,0,0,65,71,5,13080.0
+PRJ-08,Nutrition - Camp 14 Mother & Child Benefit Program,NUT,14,67,67,67,0,91.7,66,0,0,59,50,8,12870.0
+PRJ-09,Nutrition - Camp 26 Mother & Child Benefit Program,NUT,26,53,53,53,0,89.0,38,0,0,29,43,3,7077.0
+PRJ-10,DRR - Camp 12 Fire Safety Volunteers,DRR,12,27,27,11,16,87.0,21,0,50,21,22,6,4920.0
+PRJ-11,DRR - Camp 15 Cyclone Preparedness Volunteers,DRR,15,35,35,7,28,87.2,20,5,0,23,12,5,4161.0
+PRJ-12,DRR - Camp 26 Early Warning Volunteers,DRR,26,32,32,11,21,92.4,23,3,0,16,17,2,4323.0

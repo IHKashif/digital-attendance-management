@@ -1,0 +1,5 @@
+programme_id,name,duplicates_allowed
+NUT,Nutrition,True
+SR,Self-Reliance,False
+SMEP,SMEP Engineering,False
+DRR,DRR,False

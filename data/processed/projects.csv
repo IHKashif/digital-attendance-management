@@ -1,0 +1,13 @@
+project_id,programme,camp,name,target,reserve,daily_rate_usd,start,end
+PRJ-01,SMEP,12,SMEP Engineering - Camp 12 Slope Stabilization,80,16,4.0,2022-09-01,2022-11-30
+PRJ-02,SMEP,18,SMEP Engineering - Camp 18 Drainage Clearing,80,16,4.0,2022-09-01,2022-10-31
+PRJ-03,SMEP,22,SMEP Engineering - Camp 22 Pathway Repair,60,12,4.0,2022-10-01,2022-11-30
+PRJ-04,SR,4,Self-Reliance - Camp 4 Sanitary Napkin Production,50,10,3.5,2022-09-01,2022-11-30
+PRJ-05,SR,8,Self-Reliance - Camp 8 Tailoring,50,10,3.5,2022-09-01,2022-10-31
+PRJ-06,SR,26,Self-Reliance - Camp 26 Homestead Gardening,50,10,3.5,2022-10-01,2022-11-30
+PRJ-07,NUT,8,Nutrition - Camp 8 Mother & Child Benefit Program,60,12,3.0,2022-09-01,2022-11-30
+PRJ-08,NUT,14,Nutrition - Camp 14 Mother & Child Benefit Program,60,12,3.0,2022-09-01,2022-11-30
+PRJ-09,NUT,26,Nutrition - Camp 26 Mother & Child Benefit Program,50,10,3.0,2022-10-01,2022-11-30
+PRJ-10,DRR,12,DRR - Camp 12 Fire Safety Volunteers,30,6,3.0,2022-09-01,2022-11-30
+PRJ-11,DRR,15,DRR - Camp 15 Cyclone Preparedness Volunteers,30,6,3.0,2022-10-01,2022-11-30
+PRJ-12,DRR,26,DRR - Camp 26 Early Warning Volunteers,30,6,3.0,2022-09-01,2022-10-31

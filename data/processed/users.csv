@@ -1,0 +1,30 @@
+email,name,role,scope
+admin@wfp.example,Farhana Islam,wfp_admin,
+nutrition@wfp.example,Rashed Karim,wfp_programme,NUT
+selfreliance@wfp.example,Nadia Rahman,wfp_programme,SR
+smep@wfp.example,Arifur Rahman,wfp_programme,SMEP
+drr@wfp.example,Selina Akter,wfp_programme,DRR
+focal@brightwater.example,Jahid Hasan,cp,CP01
+focal@sundarpur.example,Moumita Das,cp,CP02
+focal@bayshore.example,Kamal Uddin,cp,CP03
+focal@greenleaf.example,Sharmin Sultana,cp,CP04
+focal@mothercare.example,Rokeya Begum,cp,CP05
+focal@hillside.example,Abul Kalam,cp,CP06
+deo1@greenleaf.example,Data entry operator 1,data_entry,CP04
+deo2@greenleaf.example,Data entry operator 2,data_entry,CP04
+deo3@greenleaf.example,Data entry operator 3,data_entry,CP04
+deo1@hillside.example,Data entry operator 1,data_entry,CP06
+deo2@hillside.example,Data entry operator 2,data_entry,CP06
+deo3@hillside.example,Data entry operator 3,data_entry,CP06
+deo1@sundarpur.example,Data entry operator 1,data_entry,CP02
+deo2@sundarpur.example,Data entry operator 2,data_entry,CP02
+deo3@sundarpur.example,Data entry operator 3,data_entry,CP02
+deo1@bayshore.example,Data entry operator 1,data_entry,CP03
+deo2@bayshore.example,Data entry operator 2,data_entry,CP03
+deo3@bayshore.example,Data entry operator 3,data_entry,CP03
+deo1@mothercare.example,Data entry operator 1,data_entry,CP05
+deo2@mothercare.example,Data entry operator 2,data_entry,CP05
+deo3@mothercare.example,Data entry operator 3,data_entry,CP05
+deo1@brightwater.example,Data entry operator 1,data_entry,CP01
+deo2@brightwater.example,Data entry operator 2,data_entry,CP01
+deo3@brightwater.example,Data entry operator 3,data_entry,CP01
