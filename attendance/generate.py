@@ -238,7 +238,7 @@ class Generator:
 
     def export(self, out: Path):
         out.mkdir(parents=True, exist_ok=True)
-        meta = {"exported_on": END.isoformat(), "source": "Attendance tracker (fictional data)"}
+        meta = {"exported_on": END.isoformat(), "source": "Digital Attendance Management (fictional data)"}
         registry = [{"family_case_id": h["family_case_id"], "camp": h["camp"], "block": h["block"],
                      "members": [{k: m[k] for k in ("individual_id", "name", "sex", "date_of_birth", "relationship")} for m in h["members"]]}
                     for h in self.households]

@@ -1,4 +1,4 @@
-/* Attendance Tracker dashboard. Reads data/app.json (built by attendance/pipeline.py).
+/* Digital Attendance Management dashboard. Reads data/app.json (built by attendance/pipeline.py).
    All data is fictional. Submissions added in the data entry form stay in this browser only. */
 {
 const LOCAL = "att-demo-subs-v1", ME = "att-demo-me";
@@ -78,12 +78,12 @@ function render() {
     : [["overview", "Overview"], ["duplicates", "Duplicates"], ["noshows", "No-shows"], ["map", "Camp map"], ["reports", "Reports"]];
   if (!nav.some(n => n[0] === page)) page = nav[0][0];
   app.innerHTML = `<div class="layout"><aside>
-    <div class="brand">Attendance Tracker</div>
+    <div class="brand">Digital Attendance Management</div>
     <nav>${nav.map(([k, l]) => `<button class="${k === page ? "on" : ""}" data-go="${k}">${l}</button>`).join("")}</nav>
     <div class="who"><b>${esc(u[1])}</b><br><span class="mut">${esc(u[0])}</span><br>${esc(roleLabel(u))}</div>
     <div class="foot"><button data-act="logout">Switch user</button>
       <span>Fictional data. Portfolio project by Ilhamul Huq, not affiliated with WFP or UNHCR.</span>
-      <a href="https://github.com/IHKashif/attendance-tracker">Code on GitHub</a></div>
+      <a href="https://github.com/IHKashif/digital-attendance-management">Code on GitHub</a></div>
   </aside><main>
     ${flash ? `<p class="note ${flash[1]}" role="status">${esc(flash[0])}</p>` : ""}
     ${r === "data_entry" ? "" : filtersBar()}
@@ -424,11 +424,11 @@ function loginPage() {
   const deos = D.orgs.filter(o => o[3] === "CP").map(o => D.users.find(u => u[2] === "data_entry" && u[3] === o[0])).filter(Boolean);
   const row = u => `<button class="acct" data-login="${esc(u[0])}"><b>${esc(u[1])}</b><span>${esc(u[0])}</span><span style="grid-column:1/-1">${esc(roleLabel(u))}</span></button>`;
   return `<div class="login"><div>
-    <h1>Attendance Tracker</h1>
+    <h1>Digital Attendance Management</h1>
     <p>A mini version of the attendance system used for WFP self-reliance, nutrition, engineering and disaster risk reduction projects in Cox's Bazar: ODK scans in, duplicates blocked, no-shows replaced from the reserve list, and payments worked out from the days people attended.</p>
     <p class="mut">What you see depends on who you are. WFP admin sees everything. A programme account sees its own projects. A partner organisation sees only the data its own staff collected, across any WFP programme. A data entry operator records attendance.</p>
     <form class="form" data-form="login"><label>Email<input name="email" type="email" required placeholder="name@organisation.example" autocomplete="off"></label><button class="pri" type="submit">Sign in</button></form>
-    <p class="small mut">Fictional data from September to November 2022. Portfolio project by Ilhamul Huq, not affiliated with WFP or UNHCR. <a href="https://github.com/IHKashif/attendance-tracker">Code on GitHub</a></p>
+    <p class="small mut">Fictional data from September to November 2022. Portfolio project by Ilhamul Huq, not affiliated with WFP or UNHCR. <a href="https://github.com/IHKashif/digital-attendance-management">Code on GitHub</a></p>
   </div><div>
     <h2>Demo accounts</h2><p class="small mut">Click to sign in.</p>
     <h3 style="margin-top:14px">WFP</h3>${g("wfp_admin").concat(g("wfp_programme")).map(row).join("")}
