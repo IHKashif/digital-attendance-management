@@ -18,7 +18,9 @@ people actually attended.
 
 ## How attendance was captured
 
-Data entry operators from partner organisations used ODK Collect. They scanned the beneficiary's QR
+Data entry operators from partner organisations used ODK Collect on Android devices, and submissions
+went to Moda, the web platform behind the system (a set-up similar to KoboToolbox with KoBoCollect).
+They scanned the beneficiary's QR
 code, which carries the name, individual ID, family case ID, gender and date of birth, or typed the
 individual ID. Only the ID is needed: everything else, including the camp and the projects a person
 is on, comes from the registry. The organisation comes from the operator's email.

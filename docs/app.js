@@ -425,7 +425,7 @@ function loginPage() {
   const row = u => `<button class="acct" data-login="${esc(u[0])}"><b>${esc(u[1])}</b><span>${esc(u[0])}</span><span style="grid-column:1/-1">${esc(roleLabel(u))}</span></button>`;
   return `<div class="login"><div>
     <h1>Digital Attendance Management</h1>
-    <p>A mini version of the attendance system used for WFP self-reliance, nutrition, engineering and disaster risk reduction projects in Cox's Bazar: ODK scans in, duplicates blocked, no-shows replaced from the reserve list, and payments worked out from the days people attended.</p>
+    <p>A mini version of the attendance system used for WFP self-reliance, nutrition, engineering and disaster risk reduction projects in Cox's Bazar: ODK Collect scans from Android phones in, duplicates blocked, no-shows replaced from the reserve list, and payments worked out from the days people attended.</p>
     <p class="mut">What you see depends on who you are. WFP admin sees everything. A programme account sees its own projects. A partner organisation sees only the data its own staff collected, across any WFP programme. A data entry operator records attendance.</p>
     <form class="form" data-form="login"><label>Email<input name="email" type="email" required placeholder="name@organisation.example" autocomplete="off"></label><button class="pri" type="submit">Sign in</button></form>
     <p class="small mut">Fictional data from September to November 2022. Portfolio project by Ilhamul Huq, not affiliated with WFP or UNHCR. <a href="https://github.com/IHKashif/digital-attendance-management">Code on GitHub</a></p>
